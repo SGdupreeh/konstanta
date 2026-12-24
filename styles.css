@@ -214,6 +214,7 @@ h2 span { color: var(--blue-dark); }
   .project-grid, .project-grid-large { grid-template-columns: 1fr 1fr; }
   .document-grid { grid-template-columns: 1fr 1fr; }
   .document-card:last-child { grid-column: 1 / -1; }
+  .letters-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 760px) {
@@ -272,6 +273,8 @@ h2 span { color: var(--blue-dark); }
   .collage-main { height: 78%; }
   .project-grid, .project-grid-large, .document-grid { grid-template-columns: 1fr; }
   .document-card:last-child { grid-column: auto; }
+  .letter-card { grid-template-columns: 1fr; gap: 18px; }
+  .letter-preview { max-width: 220px; }
   .heading-row, .cta-band, .evidence-band { display: block; }
   .heading-row .outline-button, .cta-band .blue-button { margin-top: 28px; }
   .split-section { grid-template-columns: 1fr; gap: 38px; }
@@ -399,6 +402,23 @@ h2 span { color: var(--blue-dark); }
 .document-card h2 { margin-top: 14px; font-size: 29px; letter-spacing: -1px; }
 .document-card p { margin: 18px 0 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
 .document-status { display: inline-block; margin-top: auto; padding-top: 20px; color: var(--blue-dark); font-size: 13px; }
+.document-card a.document-status { font-weight: 500; }
+.document-card a.document-status:hover { text-decoration: underline; }
+.letters-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 48px; }
+.letter-card { display: grid; grid-template-columns: 165px minmax(0, 1fr); gap: 24px; padding: 24px; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+.letter-preview { display: block; align-self: start; aspect-ratio: 210 / 297; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--gray); box-shadow: 0 6px 20px rgba(26,49,66,.08); transition: transform .2s ease, box-shadow .2s ease; }
+.letter-preview:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(26,49,66,.13); }
+.letter-preview img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.letter-body { display: flex; flex-direction: column; min-width: 0; }
+.letter-body h3 { margin: 10px 0 10px; font-size: 22px; font-weight: 500; letter-spacing: -.5px; line-height: 1.22; }
+.letter-body p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.55; }
+.letter-meta { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; line-height: 1.5; }
+.letter-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 18px; }
+.letter-btn { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; border-radius: 7px; font-size: 13px; font-weight: 500; transition: background .2s ease, border-color .2s ease; }
+.letter-btn-primary { color: #fff; background: var(--blue-dark); }
+.letter-btn-primary:hover { background: #1d6fa3; }
+.letter-btn-secondary { color: var(--ink); border: 1px solid var(--line); background: #fff; }
+.letter-btn-secondary:hover { border-color: var(--blue-dark); color: var(--blue-dark); }
 .details-placeholder { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 52px; }
 .details-placeholder > div { padding: 22px; border-top: 2px solid var(--blue-dark); background: #fff; }
 .details-placeholder span { display: block; color: var(--muted); font-size: 13px; }
@@ -444,6 +464,7 @@ h2 span { color: var(--blue-dark); }
   .project-grid, .project-grid-large { grid-template-columns: 1fr 1fr; }
   .document-grid { grid-template-columns: 1fr 1fr; }
   .document-card:last-child { grid-column: 1 / -1; }
+  .letters-grid { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 760px) {
@@ -457,6 +478,8 @@ h2 span { color: var(--blue-dark); }
   .collage-main { height: 78%; }
   .project-grid, .project-grid-large, .document-grid { grid-template-columns: 1fr; }
   .document-card:last-child { grid-column: auto; }
+  .letter-card { grid-template-columns: 1fr; gap: 18px; }
+  .letter-preview { max-width: 220px; }
   .heading-row, .cta-band, .evidence-band { display: block; }
   .heading-row .outline-button, .cta-band .blue-button { margin-top: 28px; }
   .split-section { grid-template-columns: 1fr; gap: 38px; }
